@@ -6346,7 +6346,7 @@ null,
 "240 ml",
 1.99,
 2.99,
-"Getränke",
+"Süßes",
 "UVP"
 ],
 [
@@ -9019,7 +9019,7 @@ null,
 "3 x 100 g",
 2.49,
 null,
-"Fleisch & Wurst",
+"Tier",
 "mit NORMA Plus App; kg 6,63 €"
 ],
 [
@@ -9046,7 +9046,7 @@ null,
 "500 ml",
 7.99,
 null,
-"Fleisch & Wurst",
+"Haushalt",
 "l 15,98 €"
 ],
 [
@@ -9055,7 +9055,7 @@ null,
 "75 ml",
 7.99,
 null,
-"Fleisch & Wurst",
+"Haushalt",
 "l 106,53 €"
 ],
 [
@@ -9109,7 +9109,7 @@ null,
 "450 g",
 4.99,
 null,
-"Fleisch & Wurst",
+"Tier",
 "kg 11,09 €"
 ],
 [
@@ -9118,7 +9118,7 @@ null,
 "200 g",
 2.99,
 null,
-"Fleisch & Wurst",
+"Tier",
 "kg 14,95 €"
 ],
 [
@@ -9154,7 +9154,7 @@ null,
 "",
 3.99,
 null,
-"Getränke",
+"Haushalt",
 "inkl. Wasserspardichtung"
 ],
 [
@@ -9163,7 +9163,7 @@ null,
 "",
 29.99,
 null,
-"Getränke",
+"Haushalt",
 ""
 ],
 [
@@ -9172,7 +9172,7 @@ null,
 "120 g",
 4.29,
 null,
-"Getränke",
+"Süßes",
 "kg 35,75 €"
 ],
 [
@@ -9316,7 +9316,7 @@ null,
 "",
 29.99,
 null,
-"Lebensmittel",
+"Haushalt",
 ""
 ],
 [
@@ -9325,7 +9325,7 @@ null,
 "",
 29.99,
 null,
-"Lebensmittel",
+"Haushalt",
 ""
 ],
 [
@@ -9334,7 +9334,7 @@ null,
 "",
 4.99,
 null,
-"Lebensmittel",
+"Haushalt",
 ""
 ],
 [
@@ -9640,7 +9640,7 @@ null,
 "180 g",
 2.99,
 null,
-"Süßes",
+"Tier",
 "mit NORMA Plus App; kg 11,06 €"
 ],
 [
@@ -9748,7 +9748,7 @@ null,
 "z.B. Classic je 250 g",
 1.19,
 2.29,
-"Haushalt",
+"Süßes",
 "mit NORMA Plus App; kg 3,96 €"
 ],
 [
@@ -9766,7 +9766,7 @@ null,
 "3 x 100 g",
 1.99,
 2.99,
-"Haushalt",
+"Süßes",
 "mit NORMA Plus App; kg 5,97 €"
 ],
 [
@@ -10180,7 +10180,7 @@ null,
 "360 g",
 4.99,
 null,
-"Haushalt",
+"Tier",
 "kg 13,86 €"
 ],
 [
@@ -10306,7 +10306,7 @@ null,
 "",
 14.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 60 x 80 cm"
 ],
 [
@@ -10315,7 +10315,7 @@ null,
 "",
 17.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 70 x 100 cm"
 ],
 [
@@ -10324,7 +10324,7 @@ null,
 "",
 24.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 80 x 120 cm"
 ],
 [
@@ -10333,7 +10333,7 @@ null,
 "",
 6.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 70 x 100 cm"
 ],
 [
@@ -10342,7 +10342,7 @@ null,
 "",
 9.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 100 x 150 cm"
 ],
 [
@@ -10351,7 +10351,7 @@ null,
 "",
 9.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 70 x 100 cm"
 ],
 [
@@ -10360,7 +10360,7 @@ null,
 "",
 14.99,
 null,
-"Deko",
+"Tier",
 "ab Mittwoch 09.12.; ca. 80 x 120 cm"
 ],
 [
@@ -11449,7 +11449,7 @@ null,
 "https://www.norma-online.de/de/angebote/"
 ]
 ],
-"ts": 1796386718,
+"ts": 1796387052,
 "img": {
 "Aldi Nord|Le Gusto Remoulade": {
 "u": "https://s7g10.scene7.com/is/image/aldinord/2002_49_2026_daenische_remoulade_400_g_1_on?wid=400&fmt=webp"
