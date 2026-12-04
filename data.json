@@ -64,7 +64,7 @@ null,
 "320 g",
 1.79,
 3.69,
-"Fleisch & Wurst",
+"Lebensmittel",
 "nur bis Mi 09.12.; kg 5,59 €"
 ],
 [
@@ -451,7 +451,7 @@ null,
 "300 g",
 1.66,
 3.49,
-"Fleisch & Wurst",
+"Lebensmittel",
 "ab Donnerstag 10.12.; kg 5,53 €"
 ],
 [
@@ -577,7 +577,7 @@ null,
 "Stück",
 0.69,
 null,
-"Fleisch & Wurst",
+"Lebensmittel",
 ""
 ],
 [
@@ -1495,7 +1495,7 @@ null,
 "320 g",
 1.66,
 3.49,
-"Fleisch & Wurst",
+"Lebensmittel",
 "ab Donnerstag 10.12.; kg 5,19 €"
 ],
 [
@@ -2053,7 +2053,7 @@ null,
 "3 Stück",
 1.58,
 2.37,
-"Fleisch & Wurst",
+"Lebensmittel",
 ""
 ],
 [
@@ -2071,7 +2071,7 @@ null,
 "0,75 l",
 12.95,
 14.95,
-"Fleisch & Wurst",
+"Getränke",
 "UVP; l 17,27 €"
 ],
 [
@@ -2287,7 +2287,7 @@ null,
 "396 g",
 5.99,
 null,
-"Fleisch & Wurst",
+"Lebensmittel",
 "kg 15,13 €; Ohne Haut. Tiefgefroren."
 ],
 [
@@ -2296,7 +2296,7 @@ null,
 "450 g",
 7.99,
 null,
-"Fleisch & Wurst",
+"Lebensmittel",
 "kg 17,76 €; Ohne Haut. Tiefgefroren."
 ],
 [
@@ -5941,7 +5941,7 @@ null,
 "2 x 320 g",
 3.59,
 6.98,
-"Fleisch & Wurst",
+"Lebensmittel",
 "mit App 3,29 €; UVP; kg 5,61 €"
 ],
 [
@@ -5950,7 +5950,7 @@ null,
 "",
 0.66,
 0.99,
-"Fleisch & Wurst",
+"Lebensmittel",
 "je Stück"
 ],
 [
@@ -6130,7 +6130,7 @@ null,
 "90 g",
 2.49,
 null,
-"Fleisch & Wurst",
+"Lebensmittel",
 "Versch. Sorten"
 ],
 [
@@ -11449,7 +11449,7 @@ null,
 "https://www.norma-online.de/de/angebote/"
 ]
 ],
-"ts": 1796387052,
+"ts": 1796387116,
 "img": {
 "Aldi Nord|Le Gusto Remoulade": {
 "u": "https://s7g10.scene7.com/is/image/aldinord/2002_49_2026_daenische_remoulade_400_g_1_on?wid=400&fmt=webp"
