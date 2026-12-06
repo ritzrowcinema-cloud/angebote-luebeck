@@ -52,6 +52,7 @@ def classify(name, paths=()):
     if 'Spielzeug' in p or 'Baby und Kinder' in p: return 'Spielzeug'
     if 'Mode und Accessoires' in p: return 'Mode'
     if 'Pflanzen' in p or 'Blumen' in p: return 'Pflanzen'
+    if food and re.search(r'qualitätswein|rotwein|weißwein|roséwein|\bbordeaux\b|spätburgunder|dornfelder|primitivo|riesling|merlot|\bsekt\b|prosecco', n, re.I) and not re.search(r'glas|gläser|kühler|essig|soße|sauce', n, re.I): return 'Getränke'
     if food:
         if segs & {'Fleisch', 'Wurstwaren', 'Geflügel'} or R_MEAT.search(n):
             if not re.search(r'fisch|lachs|hering|matjes|thunfisch|forelle|kabeljau|seelachs|scholle|garnele|vegan|vegetar|veggie|fleischsalat|brühe|fond|gewürz(?!t)|sauce|soße|chips|frischkäse|studentenfutter|iglo|schlemmer-?filet|fischstäbchen|\brama\b|culinesse|margarine|bratfett', n, re.I): return 'Fleisch & Wurst'
