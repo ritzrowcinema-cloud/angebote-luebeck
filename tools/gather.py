@@ -335,7 +335,7 @@ def main():
         s_ = D.get('stores', {}).get(st)
         if isinstance(s_, dict) and isinstance(s_.get('hinweis'), str):
             teile = [t.strip() for t in s_['hinweis'].split(';')]
-            teile = [t for t in teile if t and not re.search(r'regionalausgabe|prospekt region|region (west|ost|süd|nord)|preise aus dem|preise von norma', t, re.I)]
+            teile = [t for t in teile if t and not re.search(r'regionalausgabe|prospekt region|region (west|ost|süd|nord)|preise aus dem|preise von norma|noch nicht online|nicht verfügbar', t, re.I)]
             quelle = 'Preise aus dem Lübecker Prospekt (kaufDA)' if st != 'Norma' else 'Preise von norma-online.de'
             s_['hinweis'] = '; '.join([quelle] + teile)
     D['img'] = img
